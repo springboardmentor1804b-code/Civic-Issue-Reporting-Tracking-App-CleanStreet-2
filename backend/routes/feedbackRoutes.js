@@ -19,7 +19,6 @@ const storage = new CloudinaryStorage({
 });
 
 const upload = multer({ storage });
-// 1. GET ADMIN FEEDBACK (Must be at the top!)
 // GET /api/feedback/admin
 router.get("/admin", protect, async (req, res) => {
   try {

@@ -31,7 +31,7 @@ const Feedback = () => {
     type: "Bug",
     platform: "Mobile App (iOS)",
     complaintRef: initialRef, // This will hold the complaint ID for "Complaint Resolution" feedback
-    volunteerRating: 0, // NEW: Numeric rating for Volunteers
+    volunteerRating: 0,
     resolutionSpeed: "Fast (1-2 Days)",
     workQuality: "Good",
   });

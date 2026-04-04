@@ -205,13 +205,17 @@ const AdminFeedback = () => {
                 {tags.length > 0 && (
                   <div className="flex flex-wrap gap-2 mb-4 pb-4 border-b border-slate-200/60">
                     {tags.map((tag, i) => {
-                      if (tag.toLowerCase().includes("attachments")) return null; // Hide the raw attachment tag
-                      return (
-                        <div key={i} className="bg-white border border-slate-200 text-slate-600 text-[11px] font-bold px-2.5 py-1.5 rounded-md shadow-sm">
-                          {tag}
-                        </div>
-                      );
-                    })}
+  const lowerTag = tag.toLowerCase();
+
+  // hide attachments and complaint reference
+  if (lowerTag.includes("attachments") || lowerTag.includes("complaint ref")) return null;
+
+  return (
+    <div key={i} className="bg-white border border-slate-200 text-slate-600 text-[11px] font-bold px-2.5 py-1.5 rounded-md shadow-sm">
+      {tag}
+    </div>
+  );
+})}
                   </div>
                 )}
 
